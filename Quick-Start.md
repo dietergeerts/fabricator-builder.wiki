@@ -4,7 +4,7 @@ A walkthrough for creating your first toolkit.
 
 Start by grabbing a copy of the latest Fabricator release:
 
-### [Download Your Fabricator](#)
+### [Download Your Fabricator](https://github.com/resource/fabricator/archive/master.zip)
 
 ## 2. Start A Development Environment
 
