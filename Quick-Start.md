@@ -6,7 +6,7 @@ Start by grabbing a copy of the latest Fabricator release:
 
 ### [Download Your Fabricator](#)
 
-## 2. Development Environment
+## 2. Start A Development Environment
 
 Navigate to the Fabricator you just downloaded:
 `$ cd to/your/fabricator`
@@ -21,7 +21,7 @@ After the packages are installed and the server fires up, you are live! Check it
 
 Every time you add/remove/modify a file in the project, this page is automatically refreshed.
 
-## 3. Working With *Components* and *Structures*
+## 3. Working With *Components* And *Structures*
 
 Out of the box, Fabricator comes with a minimal set of components and structures. Most websites contain these elements, so they should serve as a good starting point. 
 
