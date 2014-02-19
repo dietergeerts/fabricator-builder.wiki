@@ -1,13 +1,140 @@
-A walkthrough on creating your first toolkit component
+A walkthrough for creating your first toolkit.
 
 ## Download
 
-## Dev environment
+Start by grabbing a copy of the latest Fabricator release:
 
-## Add style
+### [Download Your Fabricator](#)
 
-## Add functionality (JS)
+## Development Environment
+
+Navigate to the Fabricator you just downloaded:
+`$ cd to/your/fabricator`
+
+Fire up the development server by running: `npm run dev`.
+
+This command is executes `npm install && gulp dev`. On first run, this step can take a few minutes. Running `npm install` and `gulp dev` together makes collaborating with other developers easier; new and updated packages are always accounted for.
+
+After the packages are installed and the server fires up, you are live! Check it out:
+
+[http://localhost:9000](http://localhost:9000)
+
+Every time you add/remove/modify a file in the project, this page is automatically refreshed.
+
+## Working With *Components* and *Structures*
+
+Out of the box, Fabricator comes with a minimal set of components and structures. Most websites contain these elements, so they should serve as a good starting point. 
+
+You can add as many components and build as many structures as you want. 
+
+### Working With *Components*
+
+Start by opening the "button" component in your code editor (`src/toolkit/components/button.html`).
+
+You want your button to say something more interesting than "Submit". Change the "Submit" text to something else, like *"Add item"*. Hit save and flip back over to your browser, and see that the button was updated.
+
+Toggle the code preview by pressing the `</>` icon. See that the code snippet was updated as well. This is because its the same code!
+
+### Working With *Structures*
+
+Now open the "form" structure (`src/toolkit/structures/form.html`).
+
+You'll notice that we're using [Handlebars](http://handlebarsjs.com/) to do some basic templating.
+
+Within a structure, you can include any component as a custom helper. See that the `text-input.html` component is included by using `{{text-input}}`.
+
+Whenever a change is made to the `text-input.html` file, the change is reflected in every instance of that component.
+
+Try it out with your "button" component. Change the text again to something else, like *"Press me"*. Flip over to your browser and see that the component was updated on the component page and on the structures page.
+
+
+## Add Style (Sass)
+
+Now that your button has some more engaging text, we're ready to add some style.
+
+Under `src/toolkit/assets/scss`, create a new directory called `components` and add a file called `_button.scss`.
+
+Import this file into the main `toolkit.scss`. (`@import "components/button"`)
+
+Add the following styles to `button.scss`: 
+
+```css
+.button {
+    padding: 6px 12px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    background-color: #d9534f;
+    background-image: none;
+    color: #fff;
+    vertical-align: middle;
+    text-align: center;
+    white-space: nowrap;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.42857143;
+    cursor: pointer;
+}
+```
+
+Hit save and check out the results. Wicked!
+
+## Add Functionality (JavaScript)
+
+Your button is looking good; now time to make it *do* something.
+
+In your editor, navigate to `src/toolkit/assets/js` and add a new folder/file `components/button.js`.
+
+Make your button give an alert by adding the following code to `button.js`:
+
+```javascript
+var button = {
+    sayHi: function () {
+        document.querySelector(".button").addEventListener("click", function () {
+            alert("Hi!");
+        });
+    }
+};
+
+module.exports = button;
+```
+
+Then include your new module in the main `toolkit.js`:
+
+```javascript
+var button = require("./components/button");
+
+button.sayHi();
+```
+
+Fabricator comes with [Browserify](http://browserify.org/) as a simple way to modularize your JavaScript code.
+
 
 ## Build a prototype
 
+You can now include your fully functional button in a prototype. Open up `src/toolkit/prototypes/home.html` and you'll notice that in addition to the "paragraph" component, we also have the "form" structure included using the same Handlebars helper syntax. Neat.
+
+Let's change our prototype a little bit. Instead of a paragraph, we want an unordered list. We also want to add some radio inputs to the form. Update the `home.html` prototype:
+
+```markup
+<h1>Home Page Prototype</h1>
+
+{{list-ordered}}
+
+<div>
+    {{radio}}
+    {{form}}
+</div>
+```
+
+Note that you can use any component or structure in your prototypes. This is extremely useful when rapidly prototyping page templates. Your components/structures are infinitively reusable!
+
+
 ## Build for distribution
+
+Once you're satisfied with your toolkit, you're ready to build.
+
+Simply run `npm run prod` to build for production.
+
+This will compile, compress, and optimize your toolkit assets.
+
+You can deploy the contents of `dist` to any server and use it as a documentation reference.
