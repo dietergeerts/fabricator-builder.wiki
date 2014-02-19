@@ -1,3 +1,5 @@
+An explanation of the "toolkit" approach to building websites, and how Fabricator is used to make killer toolkits.
+
 ## Style guide vs toolkit
 
 ## Documenation
