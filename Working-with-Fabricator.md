@@ -1,3 +1,5 @@
+An in-depth look into how Fabricator works and an explanation of some if its more advanced features.
+
 ## Directories
 All of your work is done inside of the `src` directory. Inside you'll find two directories:
 
