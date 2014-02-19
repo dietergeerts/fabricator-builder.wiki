@@ -1,12 +1,12 @@
 A walkthrough for creating your first toolkit.
 
-## Download
+## 1. Download
 
 Start by grabbing a copy of the latest Fabricator release:
 
 ### [Download Your Fabricator](#)
 
-## Development Environment
+## 2. Development Environment
 
 Navigate to the Fabricator you just downloaded:
 `$ cd to/your/fabricator`
@@ -21,7 +21,7 @@ After the packages are installed and the server fires up, you are live! Check it
 
 Every time you add/remove/modify a file in the project, this page is automatically refreshed.
 
-## Working With *Components* and *Structures*
+## 3. Working With *Components* and *Structures*
 
 Out of the box, Fabricator comes with a minimal set of components and structures. Most websites contain these elements, so they should serve as a good starting point. 
 
@@ -48,7 +48,7 @@ Whenever a change is made to the `text-input.html` file, the change is reflected
 Try it out with your "button" component. Change the text again to something else, like *"Press me"*. Flip over to your browser and see that the component was updated on the component page and on the structures page.
 
 
-## Add Style (Sass)
+## 4. Add Style (Sass)
 
 Now that your button has some more engaging text, we're ready to add some style.
 
@@ -78,7 +78,7 @@ Add the following styles to `button.scss`:
 
 Hit save and check out the results. Wicked!
 
-## Add Functionality (JavaScript)
+## 5. Add Functionality (JavaScript)
 
 Your button is looking good; now time to make it *do* something.
 
@@ -109,7 +109,7 @@ button.sayHi();
 Fabricator comes with [Browserify](http://browserify.org/) as a simple way to modularize your JavaScript code.
 
 
-## Build a prototype
+## 6. Build a prototype
 
 You can now include your fully functional button in a prototype. Open up `src/toolkit/prototypes/home.html` and you'll notice that in addition to the "paragraph" component, we also have the "form" structure included using the same Handlebars helper syntax. Neat.
 
