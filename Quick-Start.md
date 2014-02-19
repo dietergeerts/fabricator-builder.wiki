@@ -9,6 +9,7 @@ Start by grabbing a copy of the latest Fabricator release:
 ## 2. Start A Development Environment
 
 Navigate to the Fabricator you just downloaded:
+
 `$ cd to/your/fabricator`
 
 Fire up the development server by running: `npm run dev`.
