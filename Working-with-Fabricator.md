@@ -25,5 +25,15 @@ How it works.
 Commands
 
 
+## Helper classes
+In the "form" example, you'll notice an extra tidbit in the "button" helper:
+
+`{{button "helper-class"}}`
+
+That second parameter is a list of class names that you can tack on to the component. This is very useful when using [OOCSS](http://oocss.org/).
+
+Check out the code preview and see that the "helper-class" was added to the button.
+
+
 
 
