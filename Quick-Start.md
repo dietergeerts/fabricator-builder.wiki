@@ -137,4 +137,4 @@ Simply run `npm run prod` to build for production.
 
 This will compile, compress, and optimize your toolkit assets.
 
-You can deploy the contents of `dist` to any server and use it as a documentation reference.
+You can deploy the contents of `dist` to any server and use it as a reference when building your digital properties.
