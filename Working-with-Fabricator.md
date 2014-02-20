@@ -11,20 +11,51 @@ All of your work is done inside of the `src` directory. Inside you'll find two d
 
 The `fabricator` directory contains the little bit of JavaScript and CSS required to generate your Fabricator site. You should have little need to touch these files.
 
-The `toolkit` directory is the place you'll create your toolkit.
+The `toolkit` directory is the place you'll create your toolkit. Here's what it looks like:
 
-## Views, partial views
-How to add views (pages). How partials work.
+```
+└── toolkit
+    ├── assets
+    │   ├── js
+    │   └── scss
+    ├── components
+    ├── documentation
+    ├── prototypes
+    ├── structures
+    └── views
+```
 
-How to modify the menu.
+`assets` contains the JavaScript, Sass, images, etc for your toolkit. This is where the bulk of your development happens.
 
-## f.js f.css
-Minimally invasive
+
+### Components, Structures, Prototypes
+
+`component`, `structures`, and `prototypes` contain html files that are essentially *snippets* of markup. These snippets get compiled (via Handlebars) and renders on their respective pages.
+
+You can add/remove `.html` files in these directories and they will be automatically taken care of -  no need to keep track.
+
+### Views, Partial Views
+`views/partials` are html files that are treated as Handlebars partials. The are compiled at runtime and can be accessed within any view using the Handlbars partial syntax: `{{> partial-name}}`. Fabricator comes with three partials out of the box: intro, outro, and menu.
+
+`views` contains root-level pages. For instance, `views/components.html` is accessed at (http://localhost:9000/components.html)[http://localhost:9000/components.html]. You can add any view you want, and access it in a similar fashion. This allows you to make your Fabricator documentation site best fit your needs.
+
+
+## f.js and f.css
+`f.js` and `f.css` - or before compilation, `fabricator.js` and `fabricator.scss` - are the two files that provide basic functionality and styling for the Fabricator site. They are intentionally minimal as to not conflict with anything in your toolkit.
+
+You shouldn't need to modify these files, but if you find the need to, don't sweat - they are included in the compilation tasks just like your toolkit files. Changes are automatically reflected.
 
 ## Gulp
-How it works.
 
-Commands
+Fabricator uses (Gulp)[http://gulpjs.com] as build system.
+
+You may need to make modifications to `gulpfile.js` in order to suite your needs. Have at it!
+
+There are two main gulp tasks: `gulp dev` and `gulp build --production`. The `--production` flag is needed to trigger asset minification.
+
+However, it is recommended that you just use `npm run dev` and `npm run prod` since it takes care of dependencies as well; better for multi-developer teams.
+
+
 
 
 ## Helper classes
@@ -37,5 +68,6 @@ That second parameter is a list of class names that you can tack on to the compo
 Check out the code preview and see that the "helper-class" was added to the button.
 
 
-
+## Distribution (WIP)
+Explain `npm run prod` and how to deploy a fabricator site; how to use a toolkit.
 

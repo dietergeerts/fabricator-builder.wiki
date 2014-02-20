@@ -6,7 +6,7 @@ Start by grabbing a copy of the latest Fabricator release:
 
 ### [Download Your Fabricator](https://github.com/resource/fabricator/archive/master.zip)
 
-## 2. Start A Development Environment
+## 2. Start a development environment
 
 Navigate to the Fabricator you just downloaded:
 
@@ -22,13 +22,13 @@ After the packages are installed and the server fires up, you are live! Check it
 
 Every time you add/remove/modify a file in the project, this page is automatically refreshed.
 
-## 3. Working With *Components* And *Structures*
+## 3. Working with *components* and *structures*
 
 Out of the box, Fabricator comes with a minimal set of components and structures. Most websites contain these elements, so they should serve as a good starting point. 
 
 You can add as many components and build as many structures as you want. 
 
-### Working With *Components*
+### 3.1 Working with *components*
 
 Start by opening the "button" component in your code editor (`src/toolkit/components/button.html`).
 
@@ -36,7 +36,7 @@ You want your button to say something more interesting than "Submit". Change the
 
 Toggle the code preview by pressing the `</>` icon. See that the code snippet was updated as well. This is because its the same code!
 
-### Working With *Structures*
+### 3.2 Working with *structures*
 
 Now open the "form" structure (`src/toolkit/structures/form.html`).
 
@@ -49,7 +49,7 @@ Whenever a change is made to the `text-input.html` file, the change is reflected
 Try it out with your "button" component. Change the text again to something else, like *"Press me"*. Flip over to your browser and see that the component was updated on the component page and on the structures page.
 
 
-## 4. Add Style (Sass)
+## 4. Add style (Sass)
 
 Now that your button has some more engaging text, we're ready to add some style.
 
@@ -79,7 +79,7 @@ Add the following styles to `button.scss`:
 
 Hit save and check out the results. Wicked!
 
-## 5. Add Functionality (JavaScript)
+## 5. Add functionality (JavaScript)
 
 Your button is looking good; now time to make it *do* something.
 
@@ -138,4 +138,6 @@ Simply run `npm run prod` to build for production.
 
 This will compile, compress, and optimize your toolkit assets.
 
-You can deploy the contents of `dist` to any server and use it as a reference when building your digital properties.
+Your toolkit is in `dist/toolkit`. The core of the toolkit is `toolkit.css` and `toolkit.js`. Include these two files your project, and you're good to go!
+
+You'll also get the compiled, static documentation site. You can deploy the contents of `dist` to any server and use it as a reference when building your digital properties.
