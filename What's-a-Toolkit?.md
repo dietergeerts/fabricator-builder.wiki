@@ -39,4 +39,4 @@ Fabricator's prototyping model also encourages iterative - or compounding - deve
 This process means that you can also easily use Fabricator prototypes in an early UX wireframing phase, then work those wireframes into the real, usable code for your site.
 
 ## Distribution
-At (Resource)[http://resource.com], we've found that deploying a toolkit to a CDN is a good approach.
+At [Resource](http://resource.com), we've found that deploying a toolkit to a CDN is a good approach.
