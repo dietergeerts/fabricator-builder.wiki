@@ -14,7 +14,7 @@ Navigate to the Fabricator you just downloaded:
 
 Fire up the development server by running: `npm run dev`.
 
-This command is executes `npm install && gulp dev`. On first run, this step can take a few minutes. Running `npm install` and `gulp dev` together makes collaborating with other developers easier; new and updated packages are always accounted for.
+This command is executes `npm install && gulp dev`. On first run, this step can take a few minutes. Running `npm install` and `gulp dev` together makes collaborating with other developers easier - new and updated packages are always accounted for.
 
 After the packages are installed and the server fires up, you are live! Check it out:
 
@@ -24,13 +24,13 @@ Every time you add/remove/modify a file in the project, this page is automatical
 
 ## 3. Working with *components* and *structures*
 
-Out of the box, Fabricator comes with a minimal set of components and structures. Most websites contain these elements, so they should serve as a good starting point. 
+Out of the box, Fabricator comes with a minimal set of components and structures. They are meant to serve as a starting point for your toolkit since most websites contain these patterns. 
 
-You can add as many components and build as many structures as you want. 
+With Fabricator, you can add as many components and build as many structures as you want. 
 
 ### 3.1 Working with *components*
 
-Start by opening the "button" component in your code editor (`src/toolkit/components/button.html`).
+Start by opening the "button" component in your favorite editor (`src/toolkit/components/button.html`).
 
 You want your button to say something more interesting than "Submit". Change the "Submit" text to something else, like *"Add item"*. Hit save and flip back over to your browser, and see that the button was updated.
 
@@ -42,12 +42,11 @@ Now open the "form" structure (`src/toolkit/structures/form.html`).
 
 You'll notice that we're using [Handlebars](http://handlebarsjs.com/) to do some basic templating.
 
-Within a structure, you can include any component as a custom helper. See that the `text-input.html` component is included by using `{{text-input}}`.
+Within a structure, you can include any component as a [custom helper](http://handlebarsjs.com/#helpers). See that the `text-input.html` component is included by using `{{text-input}}`.
 
 Whenever a change is made to the `text-input.html` file, the change is reflected in every instance of that component.
 
 Try it out with your "button" component. Change the text again to something else, like *"Press me"*. Flip over to your browser and see that the component was updated on the component page and on the structures page.
-
 
 ## 4. Add style (Sass)
 
@@ -55,7 +54,11 @@ Now that your button has some more engaging text, we're ready to add some style.
 
 Under `src/toolkit/assets/scss`, create a new directory called `components` and add a file called `_button.scss`.
 
-Import this file into the main `toolkit.scss`. (`@import "components/button"`)
+Import this file into the main `toolkit.scss`. 
+
+```css
+@import "components/button";
+```
 
 Add the following styles to `button.scss`: 
 
@@ -83,6 +86,8 @@ Hit save and check out the results. Wicked!
 
 Your button is looking good; now time to make it *do* something.
 
+Fabricator comes with [Browserify](http://browserify.org/). We've found that it provides one of the best ways to organize toolkits.
+
 In your editor, navigate to `src/toolkit/assets/js` and add a new folder/file `components/button.js`.
 
 Make your button give an alert by adding the following code to `button.js`:
@@ -90,7 +95,7 @@ Make your button give an alert by adding the following code to `button.js`:
 ```javascript
 var button = {
     sayHi: function () {
-        document.querySelector(".button").addEventListener("click", function () {
+        document.querySelectorAll(".button")[0].addEventListener("click", function () {
             alert("Hi!");
         });
     }
@@ -107,12 +112,14 @@ var button = require("./components/button");
 button.sayHi();
 ```
 
-Fabricator comes with [Browserify](http://browserify.org/) as a simple way to modularize your JavaScript code.
+Now when you press your button, it should say "Hi!" back to you.
 
 
 ## 6. Build a prototype
 
-You can now include your fully functional button in a prototype. Open up `src/toolkit/prototypes/home.html` and you'll notice that in addition to the "paragraph" component, we also have the "form" structure included using the same Handlebars helper syntax. Neat.
+You can now include your fully-functional button in a *prototype*. 
+
+Open up `src/toolkit/prototypes/home.html` and you'll notice that in addition to the "paragraph" component, we also have the "form" structure included using the same Handlebars helper syntax.
 
 Let's change our prototype a little bit. Instead of a paragraph, we want an unordered list. We also want to add some radio inputs to the form. Update the `home.html` prototype:
 
@@ -127,14 +134,17 @@ Let's change our prototype a little bit. Instead of a paragraph, we want an unor
 </div>
 ```
 
-Note that you can use any component or structure in your prototypes. This is extremely useful when rapidly prototyping page templates. Your components/structures are infinitively reusable!
-
+Note that you can use any component or structure in your prototypes. This is extremely useful when rapidly prototyping page templates. Your components/structures are infinitely reusable!
 
 ## Build for distribution
 
 Once you're satisfied with your toolkit, you're ready to build.
 
-Simply run `npm run prod` to build for production.
+Simply run the `prod` script to build for production:
+
+```shell
+$ npm run prod
+```
 
 This will compile, compress, and optimize your toolkit assets.
 
