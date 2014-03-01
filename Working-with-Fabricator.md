@@ -43,6 +43,10 @@ You can add/remove `.html` files in these directories and they will be automatic
 
 You shouldn't need to modify these files, but if you find the need to, don't sweat - they are included in the compilation tasks just like your toolkit files. Changes are automatically reflected.
 
+## Controls
+
+TODO
+
 ## Color chips
 
 TODO
