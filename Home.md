@@ -3,6 +3,13 @@ Fabricator is tool for creating toolkits.
 > fabricate - to make by assembling parts or sections.
 
 ## Contents
+
+----
+
+*These docs are a work in progress. More detail will be added as the project matures.*
+
+----
+
 - [Quick Start Tutorial](https://github.com/resource/fabricator/wiki/Quick-Start)
 - [What's a Toolkit?](https://github.com/resource/fabricator/wiki/What's-a-Toolkit%3F)
 - [Working with Fabricator](https://github.com/resource/fabricator/wiki/Working-with-Fabricator)
