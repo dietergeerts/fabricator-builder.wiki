@@ -47,6 +47,12 @@ You shouldn't need to modify these files, but if you find the need to, don't swe
 
 TODO
 
+## Themes
+
+Fabricator comes with two themes out-of-the-box: `dark` and `light`. By default the `dark` theme is enabled.
+
+To switch themes, change the `$theme` variables in `src/fabricator/scss/partials/_varables.scss`. The options are "dark" or "light".
+
 ## Color chips
 
 TODO
