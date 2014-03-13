@@ -73,7 +73,7 @@ e.g.
 
 Fabricator comes with two themes out-of-the-box: `dark` and `light`. By default the `dark` theme is enabled.
 
-To switch themes, change the `$theme` variables in `src/fabricator/scss/partials/_varables.scss`. The options are "dark" or "light".
+To switch themes, change the `$theme` variables in `src/fabricator/scss/partials/_varables.scss`. The options are `"dark"` or `"light"`.
 
 ## Color chips
 
@@ -81,7 +81,7 @@ TODO
 
 ## Gulp
 
-Fabricator uses (Gulp)[http://gulpjs.com] as build system.
+Fabricator uses [Gulp](http://gulpjs.com) as build system.
 
 You may need to make modifications to `gulpfile.js` in order to suite your needs. Have at it!
 
