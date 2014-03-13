@@ -19,3 +19,9 @@ Fabricator is tool for creating toolkits.
 - **Component:** The smallest unit of design. (e.g. button, input, dropdown)
 - **Structure:** The combination of two or more components. (e.g. form, header, media block)
 - **Prototype:** A collage of components and structures. Prototypes can be both abstract and concrete - style tile or page template.
+
+
+## Screenshots
+
+![Dark (default) theme](http://resource.github.io/fabricator/screenshots/dark.png)
+![Light theme](http://resource.github.io/fabricator/screenshots/light.png)
