@@ -45,7 +45,29 @@ You shouldn't need to modify these files, but if you find the need to, don't swe
 
 ## Controls
 
-TODO
+**Toggling**
+
+You can toggle visibility on elements such as _code snippets_ and _details_.
+
+The controls in the main menu allow you to toggle each type globally
+
+![Controls](http://resource.github.io/fabricator/screenshots/controls.png)
+
+You can toggle an individual item's code snippet by pressing the code toggle for that item:
+
+![Code toggle](http://resource.github.io/fabricator/screenshots/control.png)
+
+
+**Adding toggles to elements**
+
+If you wish to add a toggle hook to an element, simply add a `data-toggle` attribute to that element.
+
+e.g.
+
+```markup
+<div data-toggle="details">Some item details</div>
+<div data-toggle="code">Some item code</div>
+```
 
 ## Themes
 
@@ -78,4 +100,3 @@ Check out the code preview and see that the "helper-class" was added to the butt
 
 ## Distribution (WIP)
 TODO: Explain `npm run prod` and how to deploy a Fabricator site; how to use a toolkit.
-
