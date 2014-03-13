@@ -10,6 +10,7 @@ Fabricator is tool for creating toolkits.
 
 ----
 
+- [Demo](http://resource.github.io/fabricator/demo/)
 - [Quick Start Tutorial](https://github.com/resource/fabricator/wiki/Quick-Start)
 - [What's a Toolkit?](https://github.com/resource/fabricator/wiki/What's-a-Toolkit%3F)
 - [Working with Fabricator](https://github.com/resource/fabricator/wiki/Working-with-Fabricator)
