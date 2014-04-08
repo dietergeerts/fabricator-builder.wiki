@@ -89,6 +89,14 @@ There are two main gulp tasks: `gulp dev` and `gulp build --production`. The `--
 
 However, it is recommended that you just use `npm run dev` and `npm run prod` since it takes care of dependencies as well; better for multi-developer teams.
 
+## Upgrading to Sass 3.3.x
+
+Fabricator uses [LibSass](https://github.com/hcatlin/libsass), which does not yet have the latest features of Sass 3.3. You can follow these steps to update to [gulp-ruby-sass](https://www.npmjs.org/package/gulp-ruby-sass) in order to use Sass 3.3:
+
+1. Run the following command: `npm install --save-dev gulp-ruby-sass && npm uninstall --save-dev gulp-sass`
+2. Change the sass module require directive to `var sass = require("gulp-ruby-sass");`.
+3. Remove the `errLogToConsole: true` option from the `sass()` tasks.
+
 ## Helper classes
 In the "form" example, you'll notice an extra tidbit in the "button" helper:
 
