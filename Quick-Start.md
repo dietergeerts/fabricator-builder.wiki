@@ -8,7 +8,7 @@ Fabricator requires [node.js](http://nodejs.org/) and [gulp.js](https://github.c
 
 Start by grabbing a copy of the latest Fabricator release:
 
-### <a href="https://github.com/resource/fabricator/releases/" target="_blank">Download Your Fabricator</a>
+### <a href="https://github.com/resource/fabricator/archive/master.zip">Download Your Fabricator</a>
 
 ## 2. Start a development environment
 
