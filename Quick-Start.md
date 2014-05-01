@@ -64,7 +64,7 @@ Import this file into the main `toolkit.scss`.
 @import "components/button";
 ```
 
-Add the following styles to `button.scss`: 
+Add the following styles to `_button.scss`: 
 
 ```css
 .button {
