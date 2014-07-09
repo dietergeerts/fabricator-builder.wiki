@@ -36,7 +36,7 @@ You can add/remove `.html` files in these directories and they will be automatic
 ### Views, Partial Views
 `views/partials` are html files that are treated as Handlebars partials. The are compiled at runtime and can be accessed within any view using the Handlbars partial syntax: `{{> partial-name}}`. Fabricator comes with three partials out of the box: intro, outro, and menu.
 
-`views` contains root-level pages. For instance, `views/components.html` is accessed at (http://localhost:9000/components.html)[http://localhost:9000/components.html]. You can add any view you want, and access it in a similar fashion. This allows you to make your Fabricator documentation site best fit your needs.
+`views` contains root-level pages. For instance, `views/components.html` is accessed at [http://localhost:9000/components.html](http://localhost:9000/components.html). You can add any view you want, and access it in a similar fashion. This allows you to make your Fabricator documentation site best fit your needs.
 
 ## f.js and f.css
 `f.js` and `f.css` - or before compilation, `fabricator.js` and `fabricator.scss` - are the two files that provide basic functionality and styling for the Fabricator site. They are intentionally minimal as to not conflict with anything in your toolkit.
