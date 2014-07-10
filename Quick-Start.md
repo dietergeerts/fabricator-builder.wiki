@@ -56,7 +56,7 @@ Try it out with your "button" component. Change the text again to something else
 
 Now that your button has some more engaging text, we're ready to add some style.
 
-Under `src/toolkit/assets/scss`, create a new directory called `components` and add a file called `_button.scss`.
+Under `src/toolkit/assets/styles`, create a new directory called `components` and add a file called `_button.scss`.
 
 Import this file into the main `toolkit.scss`. 
 
@@ -92,7 +92,7 @@ Your button is looking good; now time to make it *do* something.
 
 Fabricator comes with [Browserify](http://browserify.org/). We've found that it provides one of the best ways to organize toolkits.
 
-In your editor, navigate to `src/toolkit/assets/js` and add a new folder/file `components/button.js`.
+In your editor, navigate to `src/toolkit/assets/scripts` and add a new folder/file `components/button.js`.
 
 Make your button give an alert by adding the following code to `button.js`:
 
@@ -140,7 +140,7 @@ Let's change our prototype a little bit. Instead of a paragraph, we want an unor
 
 Note that you can use any component or structure in your prototypes. This is extremely useful when rapidly prototyping page templates. Your components/structures are infinitely reusable!
 
-## Build for distribution
+## Build for production release
 
 Once you're satisfied with your toolkit, you're ready to build.
 
@@ -152,6 +152,6 @@ $ npm run prod
 
 This will compile, compress, and optimize your toolkit assets.
 
-Your toolkit is in `dist/toolkit`. The core of the toolkit is `toolkit.css` and `toolkit.js`. Include these two files your project, and you're good to go!
+Your toolkit is in `public/toolkit`. The core of the toolkit is `toolkit.css` and `toolkit.js`. Include these two files your project, and you're good to go!
 
-You'll also get the compiled, static documentation site. You can deploy the contents of `dist` to any server and use it as a reference when building your digital properties.
+You'll also get the compiled, static documentation site. You can deploy the contents of `public` to any server and use it as a reference when building your digital properties.
