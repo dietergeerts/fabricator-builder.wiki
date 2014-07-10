@@ -29,9 +29,17 @@ The `toolkit` directory is the place you'll create your toolkit. Here's what it 
 
 ### Components, Structures, Prototypes
 
-`component`, `structures`, and `prototypes` contain html files that are essentially *snippets* of markup. These snippets get compiled (via Handlebars) and renders on their respective pages.
+`component`, `structures`, and `prototypes` contain html files that are essentially *snippets* of markup. These snippets get compiled (via Handlebars) and renders on their respective pages. These are referred to as "materials".
 
 You can add/remove `.html` files in these directories and they will be automatically taken care of -  no need to keep track.
+
+### Adding new "materials"
+
+Sometimes the deisgn language of your site will require more depth than "components" and "structures". You can add new "materials" to your taxonomy using the following steps:
+
+1. Create a directory for the html snippets: `src/toolkit/{new-material-name}`.
+2. Add the new name to the `materials` array in the `gulpfile.js` config object.
+3. Add item links to the `src/toolkit/views/partials/menu.html` menu partial.
 
 ### Views, Partial Views
 `views/partials` are html files that are treated as Handlebars partials. The are compiled at runtime and can be accessed within any view using the Handlbars partial syntax: `{{> partial-name}}`. Fabricator comes with three partials out of the box: intro, outro, and menu.
