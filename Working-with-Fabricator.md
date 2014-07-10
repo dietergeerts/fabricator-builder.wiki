@@ -1,6 +1,7 @@
 An in-depth look into how Fabricator works and an explanation of some if its more advanced features.
 
 ## Directories
+
 All of your work is done inside of the `src` directory. Inside you'll find two directories:
 
 ```
@@ -16,8 +17,8 @@ The `toolkit` directory is the place you'll create your toolkit. Here's what it 
 ```
 └── toolkit
     ├── assets
-    │   ├── js
-    │   └── scss
+    │   ├── scripts
+    │   └── styles
     ├── components
     ├── documentation
     ├── prototypes
@@ -42,6 +43,7 @@ Sometimes the deisgn language of your site will require more depth than "compone
 3. Add item links to the `src/toolkit/views/partials/menu.html` menu partial.
 
 ### Views, Partial Views
+
 `views/partials` are html files that are treated as Handlebars partials. The are compiled at runtime and can be accessed within any view using the Handlbars partial syntax: `{{> partial-name}}`. Fabricator comes with three partials out of the box: intro, outro, and menu.
 
 `views` contains root-level pages. For instance, `views/components.html` is accessed at [http://localhost:9000/components.html](http://localhost:9000/components.html). You can add any view you want, and access it in a similar fashion. This allows you to make your Fabricator documentation site best fit your needs.
@@ -81,11 +83,25 @@ e.g.
 
 Fabricator comes with two themes out-of-the-box: `dark` and `light`. By default the `dark` theme is enabled.
 
-To switch themes, change the `$theme` variables in `src/fabricator/scss/partials/_varables.scss`. The options are `"dark"` or `"light"`.
+To switch themes, change the `$theme` variables in `src/fabricator/styles/partials/_varables.scss`. The options are `"dark"` or `"light"`.
 
 ## Color chips
 
-TODO
+You can use the built-in color chip utility to display branding colors, typically on the "Overview" page.
+
+There are two types: normal (default) and primary.
+
+```
+<div class="f-color-chip">
+	<div class="f-color-chip__name">orange</div>
+	<div class="f-color-chip__color">#f37042</div>
+</div>
+
+<div class="f-color-chip f-color-chip--primary">
+	<div class="f-color-chip__name">Dark</div>
+	<div class="f-color-chip__color">#203040</div>
+</div>
+```
 
 ## Gulp
 
@@ -93,9 +109,9 @@ Fabricator uses [Gulp](http://gulpjs.com) as build system.
 
 You may need to make modifications to `gulpfile.js` in order to suite your needs. Have at it!
 
-There are two main gulp tasks: `gulp dev` and `gulp build --production`. The `--production` flag is needed to trigger asset minification.
+There are two main gulp tasks: `gulp dev` and `gulp`. The "default" `gulp` task performs css and js optimizations. The `dev` task compiles an un-optimized build and starts a live-reload environment at [http://localhost:9000](http://localhost:9000).
 
-However, it is recommended that you just use `npm run dev` and `npm run prod` since it takes care of dependencies as well; better for multi-developer teams.
+It is recommended that you use `npm run dev` and `npm run prod` since it takes fetches new/updated dependencies as well; better for multi-developer teams.
 
 ## Upgrading to Sass 3.3.x
 
@@ -106,6 +122,7 @@ Fabricator uses [LibSass](https://github.com/hcatlin/libsass), which does not ye
 3. Remove the `errLogToConsole: true` option from the `sass()` tasks.
 
 ## Helper classes
+
 In the "form" example, you'll notice an extra tidbit in the "button" helper:
 
 `{{button "helper-class"}}`
@@ -113,6 +130,3 @@ In the "form" example, you'll notice an extra tidbit in the "button" helper:
 That second parameter is a list of class names that you can tack on to the component. This is very useful when using [OOCSS](http://oocss.org/).
 
 Check out the code preview and see that the "helper-class" was added to the button.
-
-## Distribution (WIP)
-TODO: Explain `npm run prod` and how to deploy a Fabricator site; how to use a toolkit.
