@@ -28,7 +28,7 @@ You combine components to form **structures**.
 
 Every part of a website can be broken down into these units.
 
-## Prototyping
+## Prototyping (templates)
 
 Prototyping is useful for quickly exploring new ideas or showing concepts. They can be anything from element collages to explicit page layouts.
 
@@ -36,7 +36,7 @@ With Fabricator, prototyping is more *useful*, since prototypes are built using 
 
 Fabricator's prototyping model also encourages iterative - or compounding - development in the browser. A prototype can start at a low fidelity, and as the style/functionality of each component/structure matures, so does your prototype.
 
-This process means that you can also easily use Fabricator prototypes in an early UX wireframing phase, then work those wireframes into the real, usable code for your site.
+This process means that you can also easily use Fabricator templates in an early UX wireframing phase, then work those wireframes into the real, usable code for your site.
 
 ## Distribution
 At [Resource](http://resource.com), we've found that deploying a toolkit to a CDN is a good approach.
