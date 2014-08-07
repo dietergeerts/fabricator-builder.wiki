@@ -119,16 +119,16 @@ button.sayHi();
 Now when you press your button, it should say "Hi!" back to you.
 
 
-## 6. Build a prototype
+## 6. Build a template
 
-You can now include your fully-functional button in a *prototype*. 
+You can now include your fully-functional button in a *template*. 
 
-Open up `src/toolkit/prototypes/home.html` and you'll notice that in addition to the "paragraph" component, we also have the "form" structure included using the same Handlebars helper syntax.
+Open up `src/toolkit/teplate/home.html` and you'll notice that in addition to the "paragraph" component, we also have the "form" structure included using the same Handlebars helper syntax.
 
-Let's change our prototype a little bit. Instead of a paragraph, we want an unordered list. We also want to add some radio inputs to the form. Update the `home.html` prototype:
+Let's change our template a little bit. Instead of a paragraph, we want an unordered list. We also want to add some radio inputs to the form. Update the `home.html` template:
 
 ```markup
-<h1>Home Page Prototype</h1>
+<h1>Home Page Template</h1>
 
 {{list-ordered}}
 
@@ -138,7 +138,7 @@ Let's change our prototype a little bit. Instead of a paragraph, we want an unor
 </div>
 ```
 
-Note that you can use any component or structure in your prototypes. This is extremely useful when rapidly prototyping page templates. Your components/structures are infinitely reusable!
+Note that you can use any component or structure in your templates. This is extremely useful when rapidly prototyping pages. Your components/structures are infinitely reusable!
 
 ## Build for production release
 
