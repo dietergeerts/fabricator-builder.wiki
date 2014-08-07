@@ -21,16 +21,16 @@ The `toolkit` directory is the place you'll create your toolkit. Here's what it 
     │   └── styles
     ├── components
     ├── documentation
-    ├── prototypes
+    ├── templates
     ├── structures
     └── views
 ```
 
 `assets` contains the JavaScript, Sass, images, etc for your toolkit. This is where the bulk of your development happens.
 
-### Components, Structures, Prototypes
+### Components, Structures, Templates
 
-`component`, `structures`, and `prototypes` contain html files that are essentially *snippets* of markup. These snippets get compiled (via Handlebars) and renders on their respective pages. These are referred to as "materials".
+`component`, `structures`, and `templates` contain html files that are essentially *snippets* of markup. These snippets get compiled (via Handlebars) and renders on their respective pages. These are referred to as "materials".
 
 You can add/remove `.html` files in these directories and they will be automatically taken care of -  no need to keep track.
 
