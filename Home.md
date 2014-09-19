@@ -24,5 +24,5 @@ Fabricator is tool for creating toolkits.
 
 ## Screenshots
 
-![Dark (default) theme](http://resource.github.io/fabricator/screenshots/dark.png)
-![Light theme](http://resource.github.io/fabricator/screenshots/light.png)
+[![Dark (default) theme](http://resource.github.io/fabricator/screenshots/dark.png)](http://resource.github.io/fabricator/screenshots/dark.png)
+[![Light theme](http://resource.github.io/fabricator/screenshots/light.png)](http://resource.github.io/fabricator/screenshots/light.png)
