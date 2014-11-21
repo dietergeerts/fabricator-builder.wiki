@@ -22,7 +22,7 @@ This command is executes `npm install && gulp dev`. On first run, this step can 
 
 After the packages are installed and the server fires up, you are live! Check it out:
 
-[http://localhost:9000](http://localhost:9000)
+[http://localhost:3000](http://localhost:3000)
 
 Every time you add/remove/modify a file in the project, this page is automatically refreshed.
 
