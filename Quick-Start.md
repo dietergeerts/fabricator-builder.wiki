@@ -16,15 +16,11 @@ Navigate to the Fabricator you just downloaded:
 
 `$ cd to/your/fabricator`
 
-Fire up the development server by running: `npm run dev`.
+Start the development server by running: 
 
-This command is executes `npm install && gulp dev`. On first run, this step can take a few minutes. Running `npm install` and `gulp dev` together makes collaborating with other developers easier - new and updated packages are always accounted for.
+`$ npm start`
 
-After the packages are installed and the server fires up, you are live! Check it out:
-
-[http://localhost:3000](http://localhost:3000)
-
-Every time you add/remove/modify a file in the project, this page is automatically refreshed.
+This will install dependencies, build once, start a server at [http://localhost:3000](http://localhost:3000), and watch for changes. Every time you add/remove/modify a file in the project, this page is automatically refreshed.
 
 ## 3. Working with *components* and *structures*
 
@@ -142,12 +138,10 @@ Note that you can use any component or structure in your templates. This is extr
 
 ## Build for production release
 
-Once you're satisfied with your toolkit, you're ready to build.
-
-Simply run the `prod` script to build for production:
+When your ready to ship your toolkit, run the `build` script:
 
 ```shell
-$ npm run prod
+$ npm run build
 ```
 
 This will compile, compress, and optimize your toolkit assets.
