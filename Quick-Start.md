@@ -18,7 +18,9 @@ Navigate to the Fabricator you just downloaded:
 
 Start the development server by running: 
 
-`$ npm start`
+```shell
+$ npm start
+```
 
 This will install dependencies, build once, start a server at [http://localhost:3000](http://localhost:3000), and watch for changes. Every time you add/remove/modify a file in the project, this page is automatically refreshed.
 
