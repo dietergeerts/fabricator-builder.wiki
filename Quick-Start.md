@@ -14,7 +14,9 @@ Start by grabbing a copy of the latest Fabricator release:
 
 Navigate to the Fabricator you just downloaded:
 
-`$ cd to/your/fabricator`
+```shell
+$ cd to/your/fabricator
+```
 
 Start the development server by running: 
 
