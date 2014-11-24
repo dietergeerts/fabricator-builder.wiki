@@ -97,7 +97,7 @@ Add the following styles to `_button.scss`:
 }
 ```
 
-Hit save and check out the results. Wicked!
+Hit save and check out the results. :cake:
 
 ## 5. Add functionality (JavaScript)
 
