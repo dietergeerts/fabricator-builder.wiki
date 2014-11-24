@@ -2,13 +2,26 @@ A walkthrough for creating your first toolkit.
 
 ## 0. Install Dependencies
 
-Fabricator requires [node.js](http://nodejs.org/) and [gulp.js](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md#1-install-gulp-globally). Ensure that you've got both installed before proceeding.
+Fabricator requires [node.js](http://nodejs.org/). There are [installers for each platform](http://nodejs.org/download/). 
+
+Installing with `brew` is a good option as well.
+
+```shell
+$ brew install node
+```
 
 ## 1. Download
 
 Start by grabbing a copy of the latest Fabricator release:
 
 ### <a href="https://github.com/resource/fabricator/archive/master.zip">Download Your Fabricator</a>
+
+Alternatively, you can install the [Yeoman](http://yeoman.io) generator and scaffold a new instance:
+
+```shell
+$ npm install -g generator-fabricator
+$ yo fabricator
+```
 
 ## 2. Start a development environment
 
