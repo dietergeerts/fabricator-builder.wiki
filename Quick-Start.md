@@ -152,6 +152,6 @@ $ npm run prod
 
 This will compile, compress, and optimize your toolkit assets.
 
-Your toolkit is in `public/toolkit`. The core of the toolkit is `toolkit.css` and `toolkit.js`. Include these two files your project, and you're good to go!
+Your toolkit is in `dist/toolkit`. The core of the toolkit is `toolkit.css` and `toolkit.js`. Include these two files your project, and you're good to go!
 
-You'll also get the compiled, static documentation site. You can deploy the contents of `public` to any server and use it as a reference when building your digital properties.
+You'll also get the compiled, static documentation site. You can deploy the contents of `dist` to any server and use it as a reference when building your digital properties.
