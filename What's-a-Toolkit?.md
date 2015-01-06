@@ -37,6 +37,3 @@ With Fabricator, prototyping is more *useful*, since prototypes are built using 
 Fabricator's prototyping model also encourages iterative - or compounding - development in the browser. A prototype can start at a low fidelity, and as the style/functionality of each component/structure matures, so does your prototype.
 
 This process means that you can also easily use Fabricator templates in an early UX wireframing phase, then work those wireframes into the real, usable code for your site.
-
-## Distribution
-At [Resource](http://resource.com), we've found that deploying a toolkit to a CDN is a good approach.
