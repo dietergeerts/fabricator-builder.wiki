@@ -81,9 +81,9 @@ e.g.
 
 ## Themes
 
-Fabricator comes with two themes out-of-the-box: `dark` and `light`. By default the `dark` theme is enabled.
+Fabricator comes with two themes out-of-the-box: `dark` and `light`. By default the `light` theme is enabled.
 
-To switch themes, change the `$theme` variables in `src/fabricator/styles/partials/_varables.scss`. The options are `"dark"` or `"light"`.
+To switch themes, change the `$theme` variables in `src/fabricator/styles/partials/_varables.scss`. The options are `$theme-light` or `$theme-dark`.
 
 ## Color chips
 
