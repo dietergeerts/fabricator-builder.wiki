@@ -136,7 +136,7 @@ Now when you press your button, it should say "Hi!" back to you.
 
 You can now include your fully-functional button in a *template*. 
 
-Open up `src/toolkit/teplate/home.html` and you'll notice that in addition to the "paragraph" component, we also have the "form" structure included using the same Handlebars helper syntax.
+Open up `src/toolkit/templates/home.html` and you'll notice that in addition to the "paragraph" component, we also have the "form" structure included using the same Handlebars helper syntax.
 
 Let's change our template a little bit. Instead of a paragraph, we want an unordered list. We also want to add some radio inputs to the form. Update the `home.html` template:
 
