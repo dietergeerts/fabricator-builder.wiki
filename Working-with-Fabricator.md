@@ -61,11 +61,11 @@ You can toggle visibility on elements such as _code snippets_ and _details_.
 
 The controls in the main menu allow you to toggle each type globally
 
-![Controls](http://resource.github.io/fabricator/screenshots/controls.png)
+![Controls](http://fbrctr.github.io/fabricator/screenshots/controls.png)
 
 You can toggle an individual item's code snippet by pressing the code toggle for that item:
 
-![Code toggle](http://resource.github.io/fabricator/screenshots/control.png)
+![Code toggle](http://fbrctr.github.io/fabricator/screenshots/control.png)
 
 
 **Adding toggles to elements**
