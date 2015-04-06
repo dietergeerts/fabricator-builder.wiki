@@ -10,10 +10,10 @@ Fabricator is tool for creating toolkits.
 
 ----
 
-- [Demo](http://resource.github.io/fabricator/toolkit/)
-- [Quick Start Tutorial](https://github.com/resource/fabricator/wiki/Quick-Start)
-- [What's a Toolkit?](https://github.com/resource/fabricator/wiki/What's-a-Toolkit%3F)
-- [Working with Fabricator](https://github.com/resource/fabricator/wiki/Working-with-Fabricator)
+- [Demo](http://fbrctr.github.io/fabricator/toolkit/)
+- [Quick Start Tutorial](https://github.com/fbrctr/fabricator/wiki/Quick-Start)
+- [What's a Toolkit?](https://github.com/fbrctr/fabricator/wiki/What's-a-Toolkit%3F)
+- [Working with Fabricator](https://github.com/fbrctr/fabricator/wiki/Working-with-Fabricator)
 
 
 ## Dictionary
@@ -24,5 +24,5 @@ Fabricator is tool for creating toolkits.
 
 ## Screenshots
 
-[![Dark (default) theme](http://resource.github.io/fabricator/screenshots/dark.png)](http://resource.github.io/fabricator/screenshots/dark.png)
-[![Light theme](http://resource.github.io/fabricator/screenshots/light.png)](http://resource.github.io/fabricator/screenshots/light.png)
+[![Dark (default) theme](http://fbrctr.github.io/fabricator/screenshots/dark.png)](http://fbrctr.github.io/fabricator/screenshots/dark.png)
+[![Light theme](http://fbrctr.github.io/fabricator/screenshots/light.png)](http://fbrctr.github.io/fabricator/screenshots/light.png)
