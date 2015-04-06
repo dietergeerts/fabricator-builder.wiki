@@ -36,7 +36,7 @@ You can add/remove `.html` files in these directories and they will be automatic
 
 ### Adding new "materials"
 
-Sometimes the deisgn language of your site will require more depth than "components" and "structures". You can add new "materials" to your taxonomy using the following steps:
+Sometimes the design language of your site will require more depth than "components" and "structures". You can add new "materials" to your taxonomy using the following steps:
 
 1. Create a directory for the html snippets: `src/toolkit/{new-material-name}`.
 2. Add the new name to the `materials` array in the `gulpfile.js` config object.
