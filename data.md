@@ -61,6 +61,12 @@ Output:
 <div class="welcome">Hello, World!</div>
 ```
 
+## Toolkit Config file
+
+Your `toolkitConfig.json` file will also be added to the data available to your materials and templates. You can access
+it through `{{toolkitConfig.property}}`
+
+
 ## Context
 
 Each view is templated with a unique context (data model) assembled from material data, front-matter, and data files.
