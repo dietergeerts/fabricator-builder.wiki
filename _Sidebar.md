@@ -1,12 +1,12 @@
 **GETTING STARTED**
-- [Quick Start](Home)
-- [What is a Toolkit?](test1)
-- [Working with Fabricator Builder]()
+- [Quick Start](home)
+- [What is a Toolkit?](what-is-a-toolkit)
+- [Working with Fabricator Builder](working-with-fabricator)
 
 **BUILDING A TOOLKIT**
-- [Materials]()
-- [Rapid Prototyping]()
-- [Data]()
+- [Materials](materials)
+- [Rapid Prototyping](rapid-prototyping)
+- [Data](data)
 - [Stylesheets and JavaScript]()
 
 **ADVANCED**
