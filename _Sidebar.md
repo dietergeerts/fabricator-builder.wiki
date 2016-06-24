@@ -1,5 +1,5 @@
 **GETTING STARTED**
-- [Quick Start](index)
+- [Quick Start](home)
 - [What is a Toolkit?](what-is-a-toolkit)
 - [Working with Fabricator Builder](working-with-fabricator)
 
