@@ -52,5 +52,5 @@ The following parameters are expected:
 <small>*Each key will result in a file composed of its glob value.*</small>
 - **toolkitConfig**, path to your toolkitConfig file.  
 <small>*It's data will be available in your materials and templates to use.*</small>  
-<small>*It's data will replace placeholders in your sass files: `/* key */` → `key: value !default;`.*</small>
+<small>*It's data will replace placeholders in your sass files: `/\* key \*/` >> `key: value !default;`.*</small>
 
