@@ -1,15 +1,15 @@
-GETTING STARTED
-- [Quick Start]()
-- [What is a Toolkit?]()
+**GETTING STARTED**
+- [Quick Start](Home)
+- [What is a Toolkit?](test1)
 - [Working with Fabricator Builder]()
 
-BUILDING A TOOLKIT
+**BUILDING A TOOLKIT**
 - [Materials]()
 - [Rapid Prototyping]()
 - [Data]()
 - [Stylesheets and JavaScript]()
 
-ADVANCED
+**ADVANCED**
 - [Third-party dependencies]()
 - [Error Handling]()
 - [Helpers]()
