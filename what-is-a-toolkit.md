@@ -1,1 +1,61 @@
-Sub page
+# WHAT IS A "TOOLKIT"?
+
+> An introduction to toolkit-driven development
+
+## Fabricating Websites
+
+Modern day web interfaces are large, complex systems of interoperable parts. If not planned thoughtfully, UI code can
+become overly complex and difficult to scale. It can be helpful to
+[take some queues from other industries](http://us5.campaign-archive1.com/?u=7e093c5cf4&id=ead8a72012&e=ecb25a3f93)
+that have solved this problem of scale already.
+
+A UI "toolkit" addresses the issue of complexity by breaking down an interface into smaller chunks. It is the digital
+equivalent of the auto industry's sub-assemblies and modules. It is a collection of independent pieces that are
+assembled to form larger pieces. A toolkit is not a website, rather it is the pieces that make up a website. These
+pieces can be used in any type of end-application, wheter it is .NET, Ruby on Rails, Node.js, or just plain HTML.
+
+Fabricator Builder is a tool for building toolkits. It provides an efficient, optimized working environment to help you
+build your toolkit.
+
+## Toolkit-driven Development
+
+Thinking of a website as a system of materials can be a powerful shift in thinking. Each piece must work both
+independently and in concert with an unknown combination of other pieces. The UI must be backend-agnostic so it can work
+in as many places as possible.
+
+To achieve this, developers must design their code to be modular and scalable. Further, toolkits should be a single
+`.js` and `.css` file that contains a site's entire design system. A developer should be able to drop these two files on
+any page and have access to the entire design system.
+
+When done well, a mature toolkit can be used to build a large number of unique pages and layouts. Once a baseline of
+materials has been built, designers can compose new pages by selecting existing materials, then design to full the gaps.
+the need to produce a layout artifact for each new page is eliminated. The time it takes to layout new pages
+dramatically decreases as the toolkit matures.
+
+## Style Guide vs Toolkit
+
+Website style guides have evolved over the years, first starting as an outreach of the tradition (print) branding style
+guides, and eventually maturing into interactive examples of how a brand should look and feel on the web. See
+[Starbucks](http://www.starbucks.com/static/reference/styleguide/), [Yelp](http://www.yelp.com/styleguide),
+[Salesforce](http://sfdc-styleguide.herokuapp.com/), [Code For Americe](http://style.codeforamerica.org/) and
+[Google's Material Design](http://www.google.com/design/spec/material-design/).
+
+A toolkit is more focused on code - specifically the modularity of website interfaces. Toolkits break down websites into
+small, repeatable chunks, then use those chunks to build an infinite number of layouts.
+[Bootstrap](http://getbootstrap.com/), [Topcoat](http://topcoat.io/topcoat/) and
+[Zurb's Foundation](http://foundation.zurb.com/) are popular toolkits.
+
+Both are great and can be extremely useful. Fabricator Builder gives you a way to combine both concepts into one
+deliverable.
+
+When you work with Fabricator Builder, you develop a brand's look and feel on the web while also producing a code
+toolkit.
+
+Next, [learn how to use Fabricator Builder](working-with-fabricator).
+
+## Helpful Resources
+
+- [Architecting a Pattern Library](http://us5.campaign-archive1.com/?u=7e093c5cf4&id=ead8a72012&e=ecb25a3f93)
+- [Responsive Deliverables](http://daverupert.com/2013/04/responsive-deliverables/)
+- [Design Systems: Building for the Future](https://css-tricks.com/design-systems-building-future/)
+- [styleguides.io](http://styleguides.io/)
