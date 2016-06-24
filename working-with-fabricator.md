@@ -32,7 +32,7 @@ The following parameters are expected:
 <small>*It's name and version will be used for the page titles.*</small>
 - **docs**, glob to your doc files.  
 <small>*markdown files with toolkit-wide documentation (e.g. usage guidelines, branding, tone).*</small>
-- **materials**, glob to your materials.  
+- **[materials](materials)**, glob to your materials.  
 <small>*Individual pieces of UI. Each one is registered as a Handlebars partial for rapid prototyping.*</small>
 - **templates**, glob to your remplates.  
 <small>*Full pages composed of materials, shown on their own page.*</small>
@@ -52,5 +52,24 @@ The following parameters are expected:
 <small>*Each key will result in a file composed of its glob value.*</small>
 - **toolkitConfig**, path to your toolkitConfig file.  
 <small>*It's data will be available in your materials and templates to use.*</small>  
-<small>*It's data will replace placeholders in your sass files: <code>/\* key \*/</code> >> `key: value !default;`.*</small>
+<small>*It's data will replace placeholders in your sass files: `/* key */` >> `key: value !default;`.*</small>
 
+# Views
+
+Fabricator Builder builds a toolkit with the following views, which are linked from the menu:
+
+- **Home**, which lists the different script and styling files that came out of your toolkit. 
+These are the ones defined in the configuration. It also have a short description about the toolkit.
+- **Docs**, where all your documentation is being added.
+- **Atoms**, one page with all your atoms.
+- **Molecules**, one page with all your molecules.
+- **Organisms**, one page with all your organisms.
+- **Templates**, which lists all your templates with their description.
+The name is a link to the actual template page, which opens in a new tab.
+
+# Controls
+
+You can toggle the visibility of notes and code snippets. The menu provides toggles for the whole page, while each 
+material has its own buttons to toggle its notes and code snippets separately.
+
+<img src="https://github.com/dietergeerts/fabricator-builder/wiki/blob/master/images/toggle-single.png">
