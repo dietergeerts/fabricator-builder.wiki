@@ -72,4 +72,4 @@ The name is a link to the actual template page, which opens in a new tab.
 You can toggle the visibility of notes and code snippets. The menu provides toggles for the whole page, while each 
 material has its own buttons to toggle its notes and code snippets separately.
 
-<img src="https://github.com/dietergeerts/fabricator-builder/wiki/blob/master/images/toggle-single.png">
+[[/images/toggle-single.png]]
