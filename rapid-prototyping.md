@@ -26,5 +26,5 @@ This outputs a template page with the default layout. *Currently, there is no po
 
 The front-matter block at the top provides context to the template.
 
-Context is also piped in from [data files](data), and your [toolkitConfig file](working-with-fabricator#configuration).
+Context is also piped in from [data files](data), and your [toolkitConfig file](data#toolkitconfig).
 In this example, `{{home.greeting}}` refers to the `greeting` property in `home.json`.
