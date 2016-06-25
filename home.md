@@ -45,8 +45,6 @@ These are all the configuration settings you need to/can use:
 You can read about the details of the configuration in the section
 [Working with Fabricator Builder](working-with-fabricator)
 
-**Make sure these paths are relative to the Fabricator Builder!**
-
 ## 4. Building your toolkit
 
 Using gulp, you can build your toolkit with Fabricator Builder
