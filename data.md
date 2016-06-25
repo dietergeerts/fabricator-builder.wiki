@@ -67,6 +67,11 @@ Your `toolkitConfig.json` file will also be added to the data available to your 
 it through `{{toolkitConfig.property}}`
 
 
+## Package file
+
+Also your `package.json` file, defined in the [configuration](configuration) will be added as data for you to use.
+Fabricator Builder itself will use it's name and version to construct the page title.
+
 ## Context
 
 Each view is templated with a unique context (data model) assembled from material data, front-matter, and data files.

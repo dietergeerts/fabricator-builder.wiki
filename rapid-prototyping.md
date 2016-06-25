@@ -28,3 +28,8 @@ The front-matter block at the top provides context to the template.
 
 Context is also piped in from [data files](data), and your [toolkitConfig file](data#toolkit-config-file).
 In this example, `{{home.greeting}}` refers to the `greeting` property in `home.json`.
+
+## Working with resources
+
+If you want to include some resources in your html directly, you can. To see which paths you need to use, you can check
+out the [toolkit output structure](stylesheets-and-javascript#toolkit-output-structure).

@@ -1,0 +1,90 @@
+# STYLESHEETS AND JAVASCRIPT
+
+> How to work with CSS and JS within Fabricator Builder
+
+Fabricator Builder comes with little opinion about how you should architect your Stylesheets and JavaScript. Each use
+case is different, so it's up to you to define what works best.
+
+## Resulting files
+
+In the [configuration](working-with-fabricator#configuration), you can define the resulting files as keys, while their
+value is what will be in those files. This way, you can have one resulting file, or multiple ones, so you can split
+your toolkit into multiple features. It's not recommended to split a lot, so try to keep everything in on file, only
+split if you really need to.
+
+Also, this way of defining the resulting files will let you specify testing styles and scripts, so you can test your
+materials in your toolkit before actually using them in your application. Each of them will be appended to the page.
+
+If you have this configuration:
+
+```json
+{
+  "scripts": {
+    "toolkit"     : "glob.to.your.toolkit.scripts",
+    "toolkit-i18n": "glob.to.extra.files.enabling.i18n",
+    "toolkit-test": "glob.to.scripts.for.testing.materials"
+  },
+  "styles": {
+    "toolkit"     : "glob.to.your.toolkit.styles",
+    "toolkit-test": "glob.to.styles.for.testing.materials"
+  }
+}
+```
+
+The following files will be created:
+
+```
+toolkit.js
+toolkit-i18n.js
+toolkit-test.js
+
+toolkit.css
+toolkit-test.css
+```
+
+As you can see, this enables us to test our materials and creating optional toolkit features.
+
+## Sass placeholders
+
+Fabricator Builder has a feature, where all data from the [toolkitConfig](data#toolkit-config-file) file will be used to 
+fill in placeholders in your stylesheets. This is a great way to parameterize your toolkit in order to build different 
+versions of it, or just make it easier to configure your toolkit and play with different options.
+
+Placeholders like this:
+
+```
+/* key */
+```
+
+Will be replaced by this:
+
+```
+key: value !default;
+```
+
+The dot notation isn't supported, so only direct key-value pairs will be used for this. But you can always use objects
+to group your data, as they will also be accessible from your [materials](materials) and [templates](rapid-prototyping).
+
+## Toolkit output structure
+
+Fabricator Builder will output the following structure:
+
+```
+└─ dist
+    ├─ assets
+    │  ├─ fabricator
+    │  │   ├─ images
+    │  │   ├─ scripts
+    │  │   └─ styles
+    │  ├─ samples
+    │  └─ toolkit
+    │      ├─ fonts
+    │      ├─ images
+    │      ├─ scripts
+    │      └─ styles
+    └─ templates
+    
+```
+
+This way, including your toolkit in your application will only requre the `toolkit` directory. Furthermore, you can work
+with your fonts and images with relative paths in your stylesheet.

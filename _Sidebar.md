@@ -7,11 +7,8 @@
 - [Materials](materials)
 - [Rapid Prototyping](rapid-prototyping)
 - [Data](data)
-- [Stylesheets and JavaScript]()
+- [Stylesheets and JavaScript](stylesheets-and-javascript)
 
 **ADVANCED**
-- [Third-party dependencies]()
-- [Error Handling]()
-- [Helpers]()
-- [Ruby Sass and other preprocessors]()
-- [Themes and customization]()
+- [Third-party dependencies](third-party-dependencies)
+- [Helpers](helpers)

@@ -35,7 +35,7 @@ materials by placing them in a subdirectory:
 └─ materials
     └─ atoms
         └─ lists
-            └─ ordered.hbs
+            ├─ ordered.hbs
             └─ unordered.hbs
 ```
 
