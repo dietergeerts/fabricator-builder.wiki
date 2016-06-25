@@ -9,18 +9,19 @@ Fabricator Builder can be run in your gulp task like so:
 ```javascript
 var fabricatorBuilder = require('fabricator-builder');
 var gulp              = require('gulp');
+var gutil             = require('gulp-util');
 
 gulp.task('default', function () {
-    fabricatorBuilder(require('./fabricatorConfig'));
+    fabricatorBuilder(require('./fabricatorConfig'), gutil.env.dev);
 });
 ```
 
-##### The `--dev` parameter
+##### The dev option
 
-Fabricator Builder will run differently depending on this parameter (given with your npm task):
+Fabricator Builder will run differently depending on this option (as second argument):
 
-- When used, it will build, serve and watch for changes, so you can develop easily.
-- When not used, it will create an optimized build of your toolkit.
+- When true, it will build, serve and watch for changes, so you can develop easily.
+- When false or not used, it will create an optimized build of your toolkit.
 
 ## Configuration
 
