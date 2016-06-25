@@ -7,12 +7,19 @@
 Fabricator Builder can be run in your gulp task like so:
 
 ```javascript
-var fabricatorBuilder = require('fabricator-builder');
-var gulp              = require('gulp');
-var gutil             = require('gulp-util');
+var fabricator = require('fabricator-builder');
+var gulp       = require('gulp');
+var gutil      = require('gulp-util');
 
 gulp.task('default', function () {
-    fabricatorBuilder(require('./fabricatorConfig'), gutil.env.dev);
+    fabricator(require('./fabricatorConfig'), gutil.env.dev);
+    
+    // If dev option is on, Fabricator Builder will have browserSync setup!
+    // So we can now add watchers, to re-run our own preparation tasks.
+    if (gutil.env.dev) {
+    
+        gulp.watch('./test/assets/scripts/**/*.js', ['scripts:prepare']);
+    }
 });
 ```
 
