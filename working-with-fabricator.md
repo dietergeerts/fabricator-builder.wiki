@@ -35,6 +35,8 @@ Fabricator Builder will run differently depending on this option (as second argu
 Fabricator Builder needs a configuration in order to work, so it knows about your files.
 The following parameters are expected:
 
+**Make sure these paths are relative to the Fabricator Builder!**
+
 - **dest**, the output directory for the optimized build.
 - **[package](data#package-file)**, path to your `package.json` file.  
 <small>*It's name and version will be used for the page titles.*</small>
