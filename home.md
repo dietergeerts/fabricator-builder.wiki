@@ -29,6 +29,7 @@ These are all the configuration settings you need to/can use:
   "templates" : "glob.to.your.templates",
   "data"      : "glob.to.your.data.files",
   "samples"   : "glob.to.your.samples",
+  "analyze"   : "glob.to.your.scripts.you.want.to.analyze",
   "jscsrc"    : "optional.path.to.your.jscsrc.file",
   "jshintrc"  : "optional.path.to.your.jshintrc.file",
   "useWebpack": true,

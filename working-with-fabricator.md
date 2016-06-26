@@ -48,6 +48,8 @@ The following parameters are expected:
 <small>*Can be fed into materials and templates.*</small>
 - **[samples](rapid-prototyping#working-with-resources)**, glob to your samples.  
 <small>*Can be any mock resource you want to use in your templates as an example.*</small>
+- **analyze**, glob to your scripts to analyze with jscs and jshint.  
+<small>*Know that jscs can take a while to complete!*</small>
 - **jscsrc**, path to your jscsrc file, to check code styling.  
 <small>***If not provided, Fabricator Builder will use its own.***</small>
 - **jshintrc**, path to your jshintrc file, to check code errors.  
