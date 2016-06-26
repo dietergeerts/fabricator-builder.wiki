@@ -22,21 +22,22 @@ $ npm install fabricator-builder --save-dev
 These are all the configuration settings you need to/can use:
 ```json
 {
-  "dest"     : "path.to.build.directory",
-  "package"  : "path.to.your.package.file",
-  "docs"     : "glob.to.your.docs.files",
-  "materials": "glob.to.your.materials",
-  "templates": "glob.to.your.templates",
-  "data"     : "glob.to.your.data.files",
-  "samples"  : "glob.to.your.samples",
-  "jscsrc"   : "optional.path.to.your.jscsrc.file",
-  "jshintrc" : "optional.path.to.your.jshintrc.file",
-  "scripts"  : {
+  "dest"      : "path.to.build.directory",
+  "package"   : "path.to.your.package.file",
+  "docs"      : "glob.to.your.docs.files",
+  "materials" : "glob.to.your.materials",
+  "templates" : "glob.to.your.templates",
+  "data"      : "glob.to.your.data.files",
+  "samples"   : "glob.to.your.samples",
+  "jscsrc"    : "optional.path.to.your.jscsrc.file",
+  "jshintrc"  : "optional.path.to.your.jshintrc.file",
+  "useWebpack": true,
+  "scripts"   : {
     "name.of.resulting.js.file": "glob.to.your.scripts.for.this.file"
   },
-  "fonts"    : "glob.to.your.fonts",
-  "images"   : "glob.to.your.images",
-  "styles"   : {
+  "fonts"     : "glob.to.your.fonts",
+  "images"    : "glob.to.your.images",
+  "styles"    : {
     "name.of.resulting.css.file": "glob.to.your.styles.for.this.file"
   },
   "toolkitConfig": "path.to.your.toolkitConfig.file"

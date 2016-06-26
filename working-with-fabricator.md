@@ -52,6 +52,7 @@ The following parameters are expected:
 <small>***If not provided, Fabricator Builder will use its own.***</small>
 - **jshintrc**, path to your jshintrc file, to check code errors.  
 <small>***If not provided, Fabricator Builder will use its own.***</small>
+- **useWebpack**, if you want to use webpack for building your scripts.
 - **[scripts](stylesheets-and-javascript)**, object defining the output toolkit scripts.  
 <small>*Each key will result in a file composed of its glob value.*</small>
 - **[fonts](rapid-prototyping#working-with-resources)**, glob to your fonts.
