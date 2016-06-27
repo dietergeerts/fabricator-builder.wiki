@@ -65,6 +65,8 @@ key: value !default;
 The dot notation isn't supported, so only direct key-value pairs will be used for this. But you can always use objects
 to group your data, as they will also be accessible from your [materials](materials) and [templates](rapid-prototyping).
 
+***Placeholders only work in your main sass file, not in includes, due to the way node-sass works.***
+
 ## Toolkit output structure
 
 Fabricator Builder will output the following structure:
