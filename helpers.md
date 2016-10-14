@@ -12,7 +12,7 @@ helpers you can use.
 
 There are some useful helpers already built into Fabricator Builder.
 
-#### 130+ helpers from [Handlebars-helpers](https://github.com/assemble/handlebars-helpers)
+#### 130+ helpers from [Handlebars-helpers](https://github.com/assemble/handlebars-helpers), prefixed with `hh`
 
 #### ITERATE
 
