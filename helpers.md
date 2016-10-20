@@ -12,9 +12,17 @@ helpers you can use.
 
 There are some useful helpers already built into Fabricator Builder.
 
-#### 130+ helpers from [Handlebars-helpers](https://github.com/assemble/handlebars-helpers), prefixed with `hh`
+### 130+ helpers from [Handlebars-helpers](https://github.com/assemble/handlebars-helpers), prefixed with `hh`
 
-#### ITERATE
+### svgIcon
+
+Will inject one of the icons from the icon folder, for using svg icons inline.
+
+```html
+<span>{{svgIcon add}}</span>
+```
+
+### iterate
 
 ```html
 {{#iterate 20}}
@@ -22,13 +30,13 @@ There are some useful helpers already built into Fabricator Builder.
 {{/iterate}}
 ```
 
-#### MATERIAL
+### material
 
 ```
 {{material name context}}
 ```
 
-#### F-COLOR-CHIPS & F-COLOR-CHIP
+### f-color-chips & f-color-chip
 
 Fabricator Builder defines default color chips to show your toolkit colors. If you don't want to create your own color
 representation chips, you can use these instead. These use `display: flex`.

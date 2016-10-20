@@ -75,6 +75,7 @@ Fabricator Builder will output the following structure:
 └─ dist
     ├─ assets
     │  ├─ fabricator
+    │  │   ├─ icons
     │  │   ├─ images
     │  │   ├─ scripts
     │  │   └─ styles

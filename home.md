@@ -37,6 +37,7 @@ These are all the configuration settings you need to/can use:
     "name.of.resulting.js.file": "glob.to.your.scripts.for.this.file"
   },
   "fonts"     : "glob.to.your.fonts",
+  "icons"     : "glob.to.your.icons",
   "images"    : "glob.to.your.images",
   "styles"    : {
     "name.of.resulting.css.file": "glob.to.your.styles.for.this.file"

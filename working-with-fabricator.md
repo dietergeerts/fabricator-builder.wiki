@@ -58,6 +58,7 @@ The following parameters are expected:
 - **[scripts](stylesheets-and-javascript)**, object defining the output toolkit scripts.  
 <small>*Each key will result in a file composed of its glob value.*</small>
 - **[fonts](rapid-prototyping#working-with-resources)**, glob to your fonts.
+- **[icons](rapid-prototyping#working-with-resources)**, glob to your icons.
 - **[images](rapid-prototyping#working-with-resources)**, glob to your images.
 - **[styles](stylesheets-and-javascript)**, object defining the output toolkit styles.  
 <small>*Each key will result in a file composed of its glob value.*</small>
