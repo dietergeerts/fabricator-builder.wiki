@@ -43,7 +43,11 @@ These are all the configuration settings you need to/can use:
     "name.of.resulting.css.file": "glob.to.your.styles.for.this.file"
   },
   "toolkitConfig": "path.to.your.toolkitConfig.file",
-  "tslint"       : "optional.path.to.your.tslint.file"
+  "tslint"       : "optional.path.to.your.tslint.file",
+  "typescript": {
+    "dest": "optional.path.to.the.ts.lib.directory",
+    "comp": "optional.glob.to.your.ts.components"
+  }
 }
 ```
 You can read about the details of the configuration in the section

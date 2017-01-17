@@ -49,6 +49,44 @@ As you can see, this enables us to test our materials and creating optional tool
 When you want to use TypeScript instead of plain JavaScript, you'll have to make use of the webPack option, which 
 includes a TypeScript loader. Also make sure you have a `tsconfig.json` file in your project root to avoid errors.
 
+### Creating a component library
+ 
+When using TypeScript, and you want to publish your npm package to be consumed by others, you can let Fabricator Builder
+create the necessary component library files, so other projects can import components easily. Just include the following
+options in your Fabricator config file:
+
+```json
+{
+  "typescript": {
+    "dest": "path.to.the.ts.lib.directory",
+    "comp": "glob.to.your.ts.components"
+  }
+}
+```
+
+This will create all `.js` and `.d.ts` files needed to easily consume your components.
+ 
+> These files are only created when run in production mode!
+ 
+In order to clarify the public API you want to expose, you can add a `components.js` and `components.d.ts` file to the 
+root of your project, which look like this:
+
+```javascript
+// components.js
+// The public API of components to use.
+
+exports.Component = require('./lib/other').Component;
+```
+
+```typescript
+// components.d.ts
+// Let TypeScript know of public components.
+
+export * from './lib/other';
+```
+
+> This is not necessary, but it makes using your component library much easier.
+
 ## Sass placeholders
 
 Fabricator Builder has a feature, where all data from the [toolkitConfig](data#toolkit-config-file) file will be used to 

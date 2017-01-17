@@ -67,6 +67,9 @@ The following parameters are expected:
 <small>*It's data will replace placeholders in your sass files: `/* key */` >> `key: value !default;`.*</small>
 - **tslint**, path to your tslint file, to check code styling of TypeScript files.  
 <small>***If not provided, Fabricator Builder will use its own.***</small>
+- **typescript**, if provided, a component library will be build, for easy consumption.  
+    - **dest**, the output directory for the built components.  
+    - **comp**, glob to the location of the TypeScript components.  
 
 ## Views
 
