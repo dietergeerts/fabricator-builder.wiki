@@ -44,6 +44,11 @@ toolkit-test.css
 
 As you can see, this enables us to test our materials and creating optional toolkit features.
 
+## Using TypeScript
+
+When you want to use TypeScript instead of plain JavaScript, you'll have to make use of the webPack option, which 
+includes a TypeScript loader. Also make sure you have a `tsconfig.json` file in your project root to avoid errors.
+
 ## Sass placeholders
 
 Fabricator Builder has a feature, where all data from the [toolkitConfig](data#toolkit-config-file) file will be used to 

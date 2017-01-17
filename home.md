@@ -42,7 +42,8 @@ These are all the configuration settings you need to/can use:
   "styles"    : {
     "name.of.resulting.css.file": "glob.to.your.styles.for.this.file"
   },
-  "toolkitConfig": "path.to.your.toolkitConfig.file"
+  "toolkitConfig": "path.to.your.toolkitConfig.file",
+  "tslint"       : "optional.path.to.your.tslint.file"
 }
 ```
 You can read about the details of the configuration in the section

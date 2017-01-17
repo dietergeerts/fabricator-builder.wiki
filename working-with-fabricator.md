@@ -65,6 +65,8 @@ The following parameters are expected:
 - **[toolkitConfig](data#toolkit-config-file)**, path to your toolkitConfig file.  
 <small>*It's data will be available in your materials and templates to use.*</small>  
 <small>*It's data will replace placeholders in your sass files: `/* key */` >> `key: value !default;`.*</small>
+- **tslint**, path to your tslint file, to check code styling of TypeScript files.  
+<small>***If not provided, Fabricator Builder will use its own.***</small>
 
 ## Views
 
